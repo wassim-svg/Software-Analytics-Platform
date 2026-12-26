@@ -1,0 +1,14 @@
+pandas>=2.2
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+fastapi
+uvicorn
+httpx
+pytest
+nbformat
+nbclient
+ipykernel
+jupyter
